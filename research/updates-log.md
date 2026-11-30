@@ -4,6 +4,41 @@
 
 ---
 
+## 2026-11-30 · AIC 学术工程侧每周扫描第九次运行（定时任务·2026-12-01 补录）
+
+- 运行：开始 **2026-11-30T10:28:31+0900**（任务触发时间戳）；采集止点约 2026-11-30T10:37+0900（末项 date 实测锚点 10:36:37）；写入开始 **未执行（原运行受阻）**；原运行 Git 提交时间戳 **未执行（受阻）**。**补录**（2026-12-01）：写入开始 **2026-12-01T07:52:45+0900**（.weekly-write.lock/owner.txt stat 实测；初记估计值 07:53:00 与实测冲突当场作废）；补录 Git 提交时间戳 **待回填**（提交后补笔）。原运行受阻原因：工作区不干净（GPT 11-19 蓝图三件套未提交），按当时规则停止写入／提交；受阻成果原件（补建）＝`/Users/larry/PET/pet-aic-research-pending/research/2026-11-30-c9dc0303/`（报告.md＋导航账本.md）。
+- 采集窗口：**2026-10-31～2026-11-30 10:28**（补扫；11-16 部分完成未推水位）；成功水位：**本轮建立（补录收尾口径）**——采集覆盖经 2026-12-01 补录核对完整（必查 5 项全部执行完毕，Sounds of Play 按明示承诺降频结清），原运行当日仅写入受阻、非采集缺失；下轮窗口起点 **2026-11-28**（自 2026-11-30 10:28 回溯 2 天）。复盘若不认此口径，可回调。
+- 轮换主题：**隔周专题试行 11-30 轮「追验证与反例」**；上轮结转补查：Sounds of Play 全文末次尝试、核心四问续（注册负担）、Fux 系线索择值、Sci Data 17 犬发表随查。
+- 必查项（逐项，禁止先写"全部完成"再列失败）：
+  1. NatureLM repo＋权重卡（每周必查）— **完成** — HF API `models/EarthSpeciesProject/NatureLM-audio`＋GitHub `earthspecies/NatureLM-audio/commits/main.atom` — 权重卡无变化（lastModified 2025-09-09、cc-by-nc-sa-4.0）；main 窗口内无新提交（最新 #20 v1.1.0 2026-11-01 已定性纯版本号跳变）；**downloads 字段 88,874** 较 11-16 的 1,682 大幅跳变、downloads_alltime=null——口径或热度变化**待核**，不作使用量结论
+  2. 本期主任务：按[评估方案 v0](../docs/方向调研/架构师-家庭连续事件检测评估方案v0.md)对照三类方法（运动／声量阈值、检测追踪＋位移、冻结音频特征＋线性分类）交付文献与工件对照 — **完成** — 对照表（指标／数据／权利条件）已交付（见判断变化与 papers 新增行）；Fux 系择值＝升入库（基线二文献级工件正主）；Ultralytics YOLO＝AGPL-3.0、BEATs 代码 MIT/checkpoint 待核、AVES2 权重卡待核——论文／代码／权重分列，商用限制均保持待核
+  3. 结转·Sounds of Play 全文（末次尝试，按 11-16 明确承诺"仍不可得即降频"）— **访问失败→降频兑现** — SSRN `papers.ssrn.com/sol3/papers.cfm?abstract_id=7612027`（WebFetch 页面✅26 页；PDF 注册墙✗不绕过）— 样本量/与 17 犬关系维持未知；页面 License Information 节新见 **"All rights reserved. No reuse allowed without permission."**；**降为低频随期刊版跟踪，不再每轮必查挂账**
+  4. 结转·Sci Data 17 犬描述论文发表随查 — **完成（仍未正式发表）** — bioRxiv API `details/biorxiv/10.64898/2026.04.20.719471`（published=NA）— 维持预印本＋托管页自述在审两分列
+  5. 主任务四问续（连续自动触发/事件区间误报时长分母/注册负担/跨家庭）— **完成（缺口维持）** — **本轮检索范围内**未定位到家庭连续 FA/h 全覆盖研究（检索范围见覆盖节；不作全领域外推）；注册负担仍无研究触及
+- 预算顺序自检：必查是否全部完成 **是**（5 项：4 完成＋1 项按明示承诺"末次尝试否则降频"执行完毕）；读原文方法节／表格的条目数 **无**（本轮深读均止于摘要级／页面级／元数据级；目标 1–2 为可选下限，如实记不凑）；深查 **5**/上限5（Fux 2019、Fux 2021、Array、AABS、Sounds of Play 页面级）
+- 入库 **4**/上限6（只设上限，未凑数；窗口外补入 2＋窗口内新增 2）：
+  1. [犬 ADHD 样行为运动模式计算分析（Bleuer-Elsner／Zamansky／Fux 等）](https://doi.org/10.3390/ani9121140)（Animals 2019-12-13，✅crossref license=CC BY 4.0（vor）；窗口外补入——11-30 专题基线二对照，Fux 系线索择值升级）— 数字口径：**24 犬（12 ADHD 样临床治疗＋12 对照，独立个体 24）**/兽医咨询室录像/无增强；自研 K9-Blyzer 自动追踪提取 **12 个运动参数、7 个组间显著**（高速度/大覆盖/频繁再定向三维度）；无 FA/h、无事件区间口径 — 证据层级：**摘要级**（OpenLB＋MDPI 页面摘要直读，方法节未逐段读） — 为何有价值：检测跟踪＋位移类的文献级工件先例，直接对照 v0 基线二；边界＝咨询室 ADHD 评估非家庭监控，不涉注册负担/跨家庭
+  2. [犬 ADHD 样行为客观视频评估（Fux 等）](https://doi.org/10.3390/ani11102806)（Animals 2021-09-26，✅crossref license=CC BY 4.0；窗口外补入）— 数字口径：ML 分类 ADHD 治疗组 vs 对照 **准确率 81%**（测试集规模摘要未给，待核）；H-score 治疗前后对比 **11 例中 8 例下降**；4 名行为专家焦点组；独立个体数摘要未给、与 2019 是否同批犬待核 — 证据层级：**摘要级** — 为何有价值：位移特征＋简单分类头首个量化结果；K9-Blyzer **代码未公开**（2026-11-30 单查询口径未命中公开仓库），取得方式待核
+  3. [犬面部情绪分类：自动面部关键点 vs 人工编码（Appels／Martvel／Zamansky／Riemer）](https://doi.org/10.1016/j.array.2026.101482)（Array 2026-11-16，**窗口内**，gold OA（OpenAlex）、具体许可条款待核）— 数字口径：烟花 vs 非烟花（恐惧情境）分类；**subject-wise 按犬留出**：人工编码 RF acc **0.90**/预测效度 0.80 vs 自动面部关键点 acc **0.70**/预测效度 0.74；独立犬数摘要未给，未知 — 证据层级：**摘要级** — 为何有价值：泛化线首个按犬隔离设计＋"自动关键点输给人工编码"负面结果，收窄全自动面部编码路线；作者与 Martvel 2025（LVLM 负面）、Fux／K9-Blyzer 系（Zamansky）重合，归并计线不计两次独立验证
+  4. [人对犬情绪的跨文化识别：语境、模态与文化（Guo 等）](https://doi.org/10.1016/j.applanim.2026.107240)（AABS 2026-11-13，**窗口内**，hybrid OA、许可待核）— 数字口径：**444 名成人被试（235 中文母语东方＋209 英文西方）**；8 类犬情绪自然视频；纯音/纯视/音视/语境化音视四条件，语境化最佳（分条件准确率摘要未给，待核）；犬只数未知 — 证据层级：**摘要级** — 为何有价值："主人确认"真值链的人因证据（模态/语境/文化强影响），含中文母语者样本，正对中国家庭适用性注
+- 判断变化：①**基线二"检测跟踪＋位移"首次有文献级工件正主**（Fux 2019/2021 K9-Blyzer 追踪位移参数＋分类头）——但场景为兽医咨询室 ADHD 评估，FA/h 与注册负担仍无覆盖；②**三类基线权利条件成表**（论文／代码／权重分列）：Fux 论文 CC BY 4.0 但 K9-Blyzer 代码未公开；Ultralytics YOLO 代码 AGPL-3.0（LICENSE 原文核对）——**商用分发/集成义务按实际集成方式评估，保持待核**；BEATs 代码 MIT、checkpoint 许可待核；AVES2 权重卡 license 待核（列表端点不回传 cardData，不推定无声明）；③**犬情绪自动识别负向证据更新**：自动面部关键点（0.70）输给人工编码（0.90，subject-wise hold-out）；人的读犬能力受模态/语境/文化强影响（含 235 名中文母语者）——"主人确认"作真值的偏差面更新；④**本轮检索范围内**未见家庭连续 FA/h 全覆盖研究（范围见覆盖节），**不外推全领域**；⑤Sci Data 17 犬维持"bioRxiv 预印本＋托管页自述在审"两分列；NatureLM 无模型/条款变化（下载计数字段异常另记待核）。
+- 纠错留痕（11-16 归类更正，依[11-16 评审](../reports/2026-11-16-隔周调研评审与蓝图启动建议.md)）：Protopopova 2016 原归"家庭独处吠叫自动检测＋远程食丸强化"系**误归类**——评审全文直读方法节：**研究者按键记录吠叫、软件计时提醒、研究者操作遥控投食器**，应为「**人工记录吠声辅助的家庭行为干预**」；招募 8 只/纳入分析 5 只/观察到下降 3 只分列；"自动检测先例／直接对准连续自动触发缺口"表述作废，自动触发问题继续另找直接证据。papers 行已更正；11-16 周记历史条目不回改，以本条为准。补录时（2026-12-01）定向复核该 PDF 原文通道（altiusaba.nl）SSL 失败，纠错依据＝评审全文直读（评审内附 PDF 链接）。
+- 筛除／存疑：LIAB 2026-11-10《Animal affective-state analysis using CNNs》（diamond OA 综述）＝背景不入库；Faragó 等 Sci Rep 2026-04-01《Dogs' reactions to motivations and emotions…》（10.1038/s41598-026-46906-y，crossref 日期 2026-12-01 补核）＝窗口外 ELTE 线扩展，线索不入库；HF/博客/YOLO 教程与数据集贩卖文全筛除（教程级/无科研标注）。
+- 其他发现（自由填写）：①视壮科技厂商验收文（videostrong.com/cn-news-show-250，⚠️**厂商材料**）提出一对一事件匹配、重复触发计误报、"安静时段也要计入分母"、跨家庭留出——**与我方 v0 评估口径同构属本轮检索范围内的观察，措辞相同不构成独立学术验证**，仅记厂商侧方法意识线索；②K9-Blyzer（Fux 系自研追踪工具）WebSearch 未命中公开仓库（单查询口径），代码取得＝待核，不能推定可得或不可得；③ESP HF 组织下 Aves2 家族条目存在（esp-aves2-* 等），列表端点无 cardData——后续按模型逐个核权重许可；④SSRN 页面级与 PDF 级通道稳定性差异再现（页面✅/PDF✗）。
+- 未入库但值得跟踪的线索：Fux 2024（Animals 14(13):1841，family dogs ADHD 测试电池，gold OA）；LIAB CNN 综述；Faragó Sci Rep 2026-04-01；Stephan 2021 PDF 全文细读（多犬户分数据表）；Scaglia 2013 经典；Sounds of Play Cell Press 期刊版（低频跟踪）。
+- 深查证据层级自报：**5**/5（不凑满上限）；本轮新条目整体层级 **摘要级（4 条均摘要级，Fux 2019 含原文页部分）**。
+- 覆盖（逐条；采集段 2026-11-30 10:28:31–约 10:37 +09，逐条时刻无独立日志的标未知）：
+  - HF API｜`models/EarthSpeciesProject/NatureLM-audio`（1）＋`models?author=EarthSpeciesProject`（20）＋`search=AVES`/`BEATs`（各 8）｜2026-11-30｜发现（权重卡无变化；列表端点无 cardData 不下推）
+  - GitHub｜`earthspecies/NatureLM-audio/commits/main.atom`（11 条）｜2026-11-30｜发现（窗口内无新提交）
+  - curl LICENSE/README｜`ultralytics/ultralytics/main/LICENSE`（AGPL-3.0）＋`microsoft/unilm/master/LICENSE`（MIT）＋`beats/README.md`＋fairseq hubert README｜2026-11-30｜发现
+  - bioRxiv API｜`details/biorxiv/10.64898/2026.04.20.719471`｜2026-11-30｜发现（published=NA）
+  - WebSearch｜`"Sounds of Play" …Cell Press…`／`dog bark detection energy threshold baseline false alarm per hour continuous recording home alone`／`open source dog detector tracking displacement rule pet activity recognition simple baseline YOLO`／`K9-Blyzer … GitHub … license`／`pet dog behavior detection household generalization unseen homes registration enrollment samples per dog 2026`（各返回上限 5）｜2026-11-30｜发现（SoP 仍 SSRN 级；厂商文/教程噪音；K9-Blyzer 无公开仓库命中）
+  - WebFetch｜SSRN `abstract_id=7612027`｜2026-11-30｜部分访问失败（页面✅含 License Information；PDF 注册墙✗）
+  - OpenAlex｜Fux 系 3 查询＋窗口扫描 2 查询（filter 2026-10-31～11-30、per-page 8、`dog behavior monitoring home video bark detection`／`canine vocalization affective state recognition`）＋Array/AABS/LIAB 逐条摘要 3 查询｜2026-11-30｜发现
+  - crossref｜`10.3390/ani9121140`＋`10.3390/ani11102806`（license=CC BY 4.0）＋`10.1038/s41598-026-46906-y`（2026-04-01）｜2026-11-30｜发现
+  - 未覆盖/失败：Protopopova 全文 PDF 定向复核（2026-12-01 补录时 altiusaba.nl SSL 失败→依评审更正）；Sounds of Play PDF；AVES2 逐模型 cardData 级许可
+- 未完成与下轮承诺：①Sounds of Play **降频兑现**，随 Cell Press 期刊版跟踪，样本量/与 17 犬关系维持未知（不再挂账）；②核心四问续（注册负担零覆盖）；③12-07 分侧复盘——本条为补录登记（原运行 11-30 写入受阻），复盘时注意口径；④下轮窗口起点 **2026-11-28**（水位已推进，复盘若不认可补录收尾口径可回调）；⑤AVES2 逐模型权重许可核对随基线三使用需求再查。
+
 ## 2026-11-16 · AIC 学术工程侧每周扫描第八次运行（定时任务）
 
 - 运行：开始 **2026-11-16T10:08:41+0900**（任务触发时间戳）；写入开始 **2026-11-16T10:23:31+0900**（.weekly-write.lock/owner.txt 创建时刻，date实测）；Git 提交时间戳 **2026-11-16T10:27:51+0900**（b48f0fb，git log %cI实测，提交后补笔回填）。
