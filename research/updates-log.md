@@ -6,6 +6,43 @@
 
 ---
 
+## 2026-12-01 · AIC 学术工程侧每周扫描第十次运行（定时任务·v9 主线首轮）
+
+- 运行：开始 **2026-12-01T08:42:53+0900**（date 实测）；写入开始 **2026-12-01T08:50:38+0900**（.weekly-write.lock/owner.txt stat 实测）；Git 提交时间戳 **待补笔回填**。
+- 采集窗口：**2026-11-28～2026-12-01 08:42**（自 11-30 补录收尾水位起点回溯 2 天）；成功水位：**不推进（部分完成）**——arXiv 信源对窗口提交未覆盖（API 索引止于 2026-11-27，列表页备用入口解析失败），按"部分扫描不推进水位"，下轮窗口起点维持 **2026-11-28**。
+- 轮换主题：**v9 主线首轮·专题池「有依据的个体理解与跨次接续」**（每轮一个主问题：本轮＝跨次接续——通用 AI＋主人自存摘要等简单做法对照专用记忆机制，先简单后复杂）；上轮结转补查：NatureLM 月度轻查（11-30 补录已查，本轮到期复核）、Sci Data 17 犬随查。
+- 必查项（逐项，禁止先写"全部完成"再列失败）：
+  1. 本期主任务主问题（跨次接续：简单做法对照专用机制）— **完成** — OpenAI 官方 Memory FAQ＋Anthropic 官方 memory tool 文档＋crossref（记忆综述／C-BARQ 效度谱系）— 证据链 4 条入库（见 papers 新增「⑤ 记忆与跨次接续」）；专用记忆框架必要性**本轮证据不足，不判定**
+  2. NatureLM 月度轻查（v9 起降为月度，11-30 后首查）— **完成** — HF API `models/EarthSpeciesProject/NatureLM-audio`＋`github.com/earthspecies/NatureLM-audio/commits/main.atom` — 权重卡无变化（lastModified 2025-09-09、cc-by-nc-sa-4.0）；main 无新提交（最新仍 #20 v1.1.0）；**downloads 字段 88,874→95,933 继续增长、downloadsAllTime 仍 null——字段口径待核维持**（HF 字段定义下次复查一并核）
+  3. Sci Data 17 犬描述论文发表随查 — **完成（仍未正式发表）** — bioRxiv API `details/biorxiv/10.64898/2026.04.20.719471`（published=NA）— 维持预印本＋托管页自述在审两分列
+  4. arXiv 窗口扫描（记忆主题 cs.CL/cs.AI＋犬声学低频轮换）— **未覆盖（信源滞后）** — export.arxiv.org（https）API totalResults 正常但**全类最新索引止于 2026-11-27**（cs.CL 无关键词对照查询 top5 亦止于 11-27；带日期控制词 electron 查询 0 佐证日期过滤失效不可用）；备用入口 `arxiv.org/list/cs.CL/2611` 列表页解析 0 条 — **不作"窗口无新增"结论**；下轮经 API＋列表页双入口补查
+  5. Sounds of Play — **按降频计划本轮不查**（11-16 承诺：低频随 Cell Press 期刊版跟踪；非访问失败，不计欠账）
+- 预算顺序自检：必查是否全部完成 **否**（5 项中 3 完成＋1 未覆盖已列备用入口＋1 按明示降频计划不查）；读原文方法节／表格的条目数 **1**（Anthropic memory tool 文档六命令机制全文直读，达目标 1–2）；深查 **4**/上限5（Anthropic 文档方法节级、OpenAI FAQ 全页级、C-BARQ(S) crossref 摘要级、记忆综述 crossref 摘要级；不凑满）
+- 入库 **4**/上限6（只设上限，未凑数；均为本轮主任务判定相关条目，arXiv 类窗口增量未覆盖另记）：
+  1. [Claude memory tool 官方文档（Anthropic）](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool)（✅官方原文，机制文档非论文；工具版本标识 memory_20250818、状态 stable；窗口外补入——跨次接续简单做法对照证据；核查2026-12-01）— 数字口径：无量化指标（机制文档）；机制＝`/memories` 文件目录六命令（view/create/str_replace/insert/delete/rename），**客户端自管存储**（数据存主人侧基础设施、Claude 仅发起操作）、跨会话持久；内存过期与敏感信息剥离由开发者负责；ZDR/HIPAA 兼容源于存储在客户端 — 证据层级：**方法节级**（机制全文直读） — 为何有价值：厂商 agent 记忆机制的内核＝简单文件操作＋按需读取，是"简单做法之后何时需要复杂机制"的第一对照锚；对主人数据主权设计有借鉴
+  2. [ChatGPT Memory FAQ（OpenAI）](https://help.openai.com/en/articles/8590148-memory-faq)（✅官方原文；页面自述 Updated 5 天前≈2026-11-26（按访问日 2026-12-01 倒推约数），窗口内；全页直读，核查2026-12-01）— 数字口径：无量化指标；机制＝saved memories（显式保存、与聊天历史分存）＋reference chat history（引用过往聊天、无单独上限、关闭后 30 天内计划删除）双通道；可查看/编辑/删除，删除传播有时延、日志保留≤30 天；功能因套餐/地区/平台而异 — 证据层级：**文档全页级** — 为何有价值：通用 AI 消费端已内置跨次记忆且用户可控——"主人自存摘要"之外的默认简单做法基线；页面窗口内更新说明该能力仍在活跃演进（Improved Memory／Project-only memory 等新机制名）
+  3. [From Storage to Experience：LLM Agent 记忆机制演化综述](https://doi.org/10.20944/preprints202601.0618.v2)（⚠️预印本 2026-01-15 待评审，posted-content、cited 1；crossref 摘要级；核查2026-12-01）— 数字口径：无量化指标；框架＝Storage（轨迹保存）→Reflection（轨迹精炼）→Experience（轨迹抽象）三阶段，驱动＝长程一致性需求＋动态环境挑战 — 证据层级：**摘要级** — 为何有价值：专用记忆机制侧的分类锚，为"何时需要向量库/图谱级机制"提供讨论框架；预印本不升格
+  4. [C-BARQ 简化版（C-BARQ(S)）效度验证（基于 Dog Aging Project 队列）](https://doi.org/10.1371/journal.pone.0299973)（✅PLOS ONE 2024-04-11，crossref 摘要级、cited 26；窗口外补入——主人自报数据源效度谱系证据；核查2026-12-01）— 数字口径：长版 100 项→短版 42 项；**435 位主人**在同犬主对、60 天内完成长短两版一致性对比；依托 Dog Aging Project 全国性大规模纵向队列（DAP 纵向产出仍活跃：AJVR 2026 近作 [10.2460/ajvr.26.02.0065](https://doi.org/10.2460/ajvr.26.02.0065)，元数据级，并入此行不另立）— 证据层级：**摘要级** — 为何有价值：主人自存摘要作为个体理解数据源有研究级效度谱系＋纵向队列支撑；与 CREMD 主人标注偏差线互补（自报可用≠无偏差）
+- 判断变化：①**跨次接续"简单做法优先"首次获两条官方证据链支撑**——通用 AI 消费端已内置可查看/编辑/删除的跨次记忆（OpenAI），厂商 agent 记忆工具本身即文件式客户端自管（Anthropic）——"复杂记忆机制"的内核是简单文件操作＋按需读取；专用框架（向量库/图谱）必要性**本轮证据不足，不判定**；②主人自存摘要有研究级数据源传统（C-BARQ 效度谱系＋DAP 纵向队列），且偏差面已有独立研究记录（CREMD 主人/非主人一致度差、跨文化读犬差异）——"简单做法"不等于零偏差；③专用机制侧仅预印本综述锚点（三阶段框架）；犬场景"简单 vs 复杂"实证对照**本轮检索范围内**未定位到，不外推全领域；④arXiv 窗口增量未覆盖（API 索引滞后至 11-27），不作"无新增"。
+- 筛除／存疑：TechRxiv 2025《Memory in LLM-based Multi-agent Systems》（10.36227/techrxiv.176539617.79044553/v1，cited 0）——与上综述重叠，降线索；SSRN《Does Memory Credit Travel? Paired Factorial Audits of LLM-Agent Memory》（10.2139/ssrn.7160321，2026）——LLM 记忆隐私/公平审计方向，跨专题线索不入库；SSRN《Learned Importance Scoring for Adaptive Memory Compaction》（cited 0）——线索；owner diary 检索命中的宠物食品消费类文献——与主问题无关，筛除。
+- 其他发现（自由填写）：①**同晨并行任务观察＋跨侧证据呼应**：市场侧定时任务本轮同日运行并先行完成（c6aa266 主提交 08:50:03＋33c183e 补笔 08:50:33+09，持锁 08:46–08:50；本研究任务锁前预检 HEAD＝8a8657a，锁内复查已为 33c183e，origin/main 同步、工作区干净、无分叉——两侧当日错峰串行，锁未冲突）；市场侧 v9 首轮主问题同属跨次接续族（「主人为何需要跨次理解与接续」），其采到**豆包记忆官方文档✅（国内通用 AI 跨次基线：上限、自动覆盖最早、"不记所有细节只提炼总结"、"无法实时更新"、口头纠错入口）**与本研究侧 OpenAI/Anthropic 官方证据构成**国内外通用 AI 跨次记忆互补证据对**，口径以各自周记为准不互推；②OpenAlex 免费 IP 日额度耗尽（本轮改 crossref 成功）——通道备忘：OpenAlex 已不稳定，crossref＋Europe PMC 作备用主链；③OpenAI FAQ 出现"dot 有自己的记忆""Improved Memory""Project-only memory"等新机制名——通用 AI 记忆功能 2026-11 底仍在快速演进，后续复查须注意页面版本差异；④Anthropic 文档明示内存过期（定期删久未访问文件）与纠错（str_replace/delete）均为文件式方案内既存设计点——「可修订策略、纠错与遗忘」专题在文件式方案里已有机制级参照。
+- 未入库但值得跟踪的线索：arXiv 11-28～12-01 窗口补查（API 索引到位后，双入口）；TechRxiv 2025 记忆综述；SSRN 记忆审计文（纠错/遗忘专题可能相关）；Dog Aging Project 独立行（AJVR 2026-02 近作，元数据级）随「基础能力的数据与知识来源」专题再拆；C-BARQ 长版原件 Hsu & Serpell 2003（JVPTBEH 谱系源头，逐项一致性数字待读全表）。
+- 深查证据层级自报：**4**/5（Anthropic 方法节级、OpenAI 全页级、C-BARQ 摘要级、survey 摘要级）；本轮新条目整体层级 **混合（2 官方文档级、2 摘要级）**。
+- 覆盖（逐条；采集段 2026-12-01 08:42–约 08:56 +09，逐条时刻无独立日志的标未知）：
+  - arXiv API（https）｜`(all:"agent memory" OR all:"long-term memory" OR all:"memory mechanism") AND (cat:cs.CL OR cat:cs.AI)` sortBy=submittedDate desc max_results=60；对照：`cat:cs.CL` 无词 top5；控制词 electron 带日期过滤 0——判定索引止于 2026-11-27｜2026-12-01｜**未覆盖（窗口 11-28～12-01 提交未收录）**
+  - arXiv 列表页｜`arxiv.org/list/cs.CL/2611`｜2026-12-01｜**访问失败**（解析 0 条）
+  - arXiv API 犬声学｜`(dog OR canine OR cat) AND (vocalization OR bark OR bioacoustic OR behavior recognition)` desc max_results=40｜2026-12-01｜**未覆盖**（同索引滞后）
+  - crossref｜`query=LLM agent memory survey` rows 6＋`works/10.20944/preprints202601.0618.v2`＋`works/10.1371/journal.pone.0299973`＋`query=C-BARQ … validity` rows 6＋`query=Dog Aging Project owner survey longitudinal` rows 5＋`query=pet owner maintained diary health record dog longitudinal` rows 5（噪音无命中）｜2026-12-01｜发现
+  - WebFetch｜OpenAI `help.openai.com/en/articles/8590148-memory-faq`（全页）｜2026-12-01｜发现；Anthropic memory tool 文档（docs.claude.com 重定向 platform.claude.com 后全页）｜2026-12-01｜发现
+  - HF API｜`models/EarthSpeciesProject/NatureLM-audio`｜2026-12-01｜发现（权重卡无变化）
+  - GitHub｜`earthspecies/NatureLM-audio/commits/main.atom`｜2026-12-01｜发现（无新提交）
+  - bioRxiv API｜`details/biorxiv/10.64898/2026.04.20.719471`｜2026-12-01｜发现（published=NA）
+  - OpenAlex｜`search=long-term memory LLM agent survey`＋`search=C-BARQ …`｜2026-12-01｜**访问失败**（免费 IP 日额度耗尽）→crossref 备用成功
+  - 未覆盖/失败汇总：arXiv 窗口（API＋列表页双入口均未覆盖窗口）；OpenAlex（额度）；Sounds of Play 按计划不查
+- 未完成与下轮承诺：①**arXiv 11-28～12-01 窗口补查**（API＋列表页双入口；补齐后本窗口才可对增量下"无新增"结论）；②跨次接续专题续：下轮（12-14 或复盘后安排）主问题从专题池续选（候选「可修订策略、纠错与遗忘」），专用记忆框架必要性判据继续收证据；③12-07 分侧复盘按安排进行（本轮不触发）；④下轮窗口起点 **2026-11-28**（水位不推进，补扫口径；若 12-07 复盘调整长窗口收窄，以后续决定为准）；⑤Sounds of Play 维持低频随期刊版不挂账。
+
+---
+
 ## 2026-12-01 · 按 v9 定位调整＋评审 §6 纠错落地（非定时扫描）
 
 - 性质：GPT《[依据 v9 蓝图调整调研任务要求](../reports/2026-12-01-依据v9蓝图调整调研任务要求.md)》§6 一次性修正＋§7 维护清单，军师执行（v9 定位落地）。

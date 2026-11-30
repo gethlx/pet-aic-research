@@ -63,6 +63,15 @@
 | Neural mechanisms for lexical processing in dogs（Andics等） | Science 2016，原文待补；[建仓线索](../docs/04-references.md) | 犬听觉词／语调背景；具体脑区表述及后续修正待核，不能推定工程干预有效 | 方法背景 |
 | 犬跟随屏幕／录像指令（Pongrácz、Péter等） | 2003+，逐篇原文待拆分；[建仓线索](../docs/04-references.md) | 远程信号研究线索，不当通用产品证明 | 背景／方法待核 |
 
+## ⑤ 记忆与跨次接续（v9 主线，2026-12-01 起）
+
+| 研究 | 发表／来源 | 结果及证据边界 | 可用性 |
+|---|---|---|---|
+| Claude memory tool 官方文档（Anthropic） | ✅[官方机制文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool)（stable；工具版本标识 memory_20250818；机制全文直读，核查2026-12-01；窗口外补入——v9 跨次接续简单做法对照证据） | 跨会话记忆＝`/memories` 文件目录六命令（view/create/str_replace/insert/delete/rename），**客户端自管存储**（数据存主人侧基础设施，Claude 仅发起操作），会话开始自动查内存、随时写进展、assume interruption；可与 context editing／compaction 配合；文档明示内存过期（定期删久未访问文件）与敏感信息剥离由开发者负责；ZDR/HIPAA 兼容源于存储在客户端 | **通用组件方法锚点**：厂商 agent 记忆的内核＝简单文件操作＋按需读取——"简单做法之后何时需要复杂机制"的第一对照参照；无量化指标（机制文档）；不涉犬场景，部署判断待本应用验证 |
+| ChatGPT Memory FAQ（OpenAI） | ✅[官方帮助文档](https://help.openai.com/en/articles/8590148-memory-faq)（页面自述 Updated 5 天前≈2026-11-26，按访问日 2026-12-01 倒推约数，窗口内；全页直读，核查2026-12-01） | 通用 AI 消费端跨次记忆双通道：saved memories（显式保存、与聊天历史分存，删除原聊天不自动删记忆）＋reference chat history（引用过往聊天、无单独上限、关闭后 30 天内计划删除）；可查看（Memory summary／Sources）/编辑/删除，删除传播有时延、日志保留≤30 天；功能因套餐/地区/平台/工作区而异；出现 Improved Memory、"dot 有自己的记忆"、Project-only memory 等新机制名 | **简单做法基线**：主人侧零开发的跨次记忆已存在且用户可控；控件差异与删除时延是产品设计约束；无量化指标（机制文档）；不涉犬场景 |
+| From Storage to Experience：LLM Agent 记忆机制演化综述 | ⚠️[预印本 2026-01-15](https://doi.org/10.20944/preprints202601.0618.v2)（posted-content 待评审，cited 1；crossref 摘要级，核查2026-12-01） | 三阶段演化框架：Storage（轨迹保存）→Reflection（轨迹精炼）→Experience（轨迹抽象）；两驱动＝长程一致性需求＋动态环境挑战；机制研究横跨操作系统工程与认知科学两传统，作者称现有研究碎片化 | **专用记忆机制侧分类锚**：讨论"何时需要向量库/图谱级机制"的框架参照；预印本不升格；全文未读，框架细节与机制例证待核 |
+| C-BARQ 简化版（C-BARQ(S)）效度验证（基于 Dog Aging Project 队列） | ✅[PLOS ONE 2024-04-11](https://doi.org/10.1371/journal.pone.0299973)（crossref 摘要级，cited 26；窗口外补入——主人自报数据源效度谱系证据；核查2026-12-01） | 长版 100 项主人自评量表→短版 42 项；**435 位主人**在同犬主对、60 天内完成长短两版一致性对比；依托 Dog Aging Project（DAP）全国性大规模纵向队列；DAP 纵向产出仍活跃（AJVR 2026 近作 [10.2460/ajvr.26.02.0065](https://doi.org/10.2460/ajvr.26.02.0065)，元数据级，并入此行） | **主人自存摘要的数据源研究级先例**：主人自报个体行为有成熟效度谱系＋纵向队列支撑；与 CREMD 主人标注偏差线互补（自报可用≠无偏差）；逐项一致性数字全文未读，待核；C-BARQ 长版原件（Hsu & Serpell 2003）溯源待补 |
+
 ## 新条目的必要笔记
 
 至少写来源、发表与核查日期、任务／物种／动物数量、标签和指标、基线、按个体划分、外部验证、利益关系、使用边界。缺失写未知。健康预警补每宠每日误报、漏报、提前量和后续行动。允许追溯关键旧文献和负面结果；代码／数据／权重许可到对应资源表分别核查。
