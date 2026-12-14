@@ -17,6 +17,7 @@
 
 | 工具 | 用途 | 原始入口／许可与版本状态 |
 |---|---|---|
+| mem0（mem0ai） | LLM agent 记忆层（向量＋BM25＋实体多信号检索、实体链接、时序检索）；v9「记忆与跨次接续」修订机制候选（12-14 轮） | ✅[GitHub repo](https://github.com/mem0ai/mem0) Apache-2.0（README 徽章，核查2026-12-14）；OSS SDK 自托管（默认 in-memory vector＋SQLite history，Node quickstart 直读）；Python SDK 2.2.1／TS 3.3.1（pyproject 2026-09）；README 自报 benchmark（LoCoMo 92.5 等）为平台版口径、明示开源用户数字不同——⚠️来源自报不采信。**核查2026-12-14（README＋quickstart 文档级＋最新提交标题级）：2026-04 新算法文档明示 "Single-pass ADD-only extraction — one LLM call, no UPDATE/DELETE. Memories accumulate; nothing is overwritten"**，最新 docs 提交（2026-12-08）"document search hiding superseded memories by default"——**"删除的实际覆盖"在该工件当前形态＝检索层屏蔽过时记忆而非物理删除**；quickstart API 面（add/search）未展示 delete（旧版本曾有 delete/delete_all，是否仍保留待核）；活跃维护（2026-11~12 连续提交）；复杂记忆框架必要性仍不判定——与 papers ⑤ Claude memory tool／ChatGPT Memory FAQ（简单做法）对照，mem0 为专用框架侧候选锚 |
 | Voxaboxen | 动物声音标注 | [ESP组织](https://github.com/earthspecies)，具体repo、license、维护日期待核 |
 | Biodenoising | 生物声学去噪 | [ESP组织](https://github.com/earthspecies)，具体repo、license、维护日期待核 |
 | BEANS／BEBE评测脚本 | 基准评估 | [ESP组织](https://github.com/earthspecies)，脚本与子数据许可分开核对 |
