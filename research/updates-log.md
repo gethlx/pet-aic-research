@@ -4,6 +4,41 @@
 
 ---
 
+## 2026-12-28 · AIC 学术工程侧每周扫描第十二次运行（定时任务·v9 隔周专题 12-28 轮「追验证与反例」）
+
+- 运行：开始 **2026-12-28T10:06:06+0900**（任务触发时间戳）；首次联网时刻未记钟（采集期窗口内，10:06–10:14）；写入开始 **2026-12-28T10:14:11+0900**（.weekly-write.lock/owner.txt stat 实测）；Git 提交时间戳 **提交后补笔回填**。
+- 采集窗口：**2026-11-28～2026-12-28 10:06**（上轮部分完成同起点补扫口径）；成功水位：**不推进（部分完成）**——主任务"跨家庭研究精读"未命中对象（检索三通道访问失败＋EPMC 命中无相关）、arXiv 子类窗口增量连续两轮未覆盖，按"部分扫描不推进水位"，下轮窗口起点维持 **2026-11-28**。
+- 轮换主题：**v9 隔周专题 12-28 轮「追验证与反例」**（v0 三类方法对照＋许可核对为主任务；主问题同市场侧）；上轮结转补查：arXiv 子类换通道、mem0 delete 现存性、AVSAB 深查、Takeuchi/Herron 引用追溯。
+- 必查项（逐项，禁止先写"全部完成"再列失败）：
+  1. v0 三类方法文献与工件对照（指标/数据/权利条件）＋代码/数据/权重许可核对 — **完成** — AVS2 HF 卡直读＋unilm LICENSE 直读＋BEATs README 直读＋FilterNet EPMC core 摘要直读；对照表类一/类三行更新＋[交付页](12-28轮-追验证与反例对照.md)落盘
+  2. 跨家庭研究检索（发现则优先精读切分与误报口径）— **部分完成（未命中）** — WebSearch（503）、S2 search API（429）、arXiv API（301→解析 0 entries）三通道**访问失败**；Europe PMC（`"dog" AND "home alone" AND (monitoring OR detection) AND (accelerometer OR wearable OR camera)`，hitCount 37）命中全为无关（1 条硬货 FilterNet 为生产验证非跨家庭切分）——**"未检索到≠不存在"**，不外推
+  3. arXiv 子类补查换通道（上轮待办②）— **访问失败** — 三通道（WebSearch/S2/arXiv API）全败，窗口增量（wearable/separation/activity recognition 子类）连续两轮未覆盖；按 AUTOMATION 连续两周条款**缩减计划：改随主任务月度轻查**，不再单独挂账
+  4. mem0 delete API 现存性＋历史清理行为（上轮待办④）— **完成（代码级直读，未实跑不称复现）** — main 分支 `mem0/memory/main.py`：update/delete/delete_all/history 全部现存（:1829/:1883/:1904/:1960＋async 版）；`_delete_memory`（:2116–2134）＝向量库物理删除＋history 表写 'DELETE' 事件**保留 prev_value 原文**——**12-14"ADD-only（no UPDATE/DELETE）"表述过宽已纠**（ADD-only 系提取算法层口径；API 层删除一直存在），已回写 [12-14 交付页](12-14轮-方法依据与修订对照.md)
+  5. AVSAB position statement 深查（上轮待办③）— **完成** — [2021 人道犬训练立场声明 PDF](https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf) 4 页全文直读（pypdf 提取）：无证据表明厌恶训练必要、厌恶方法不应用于犬训练或行为障碍治疗
+  6. Takeuchi/Herron 引用追溯择值（上轮待办⑤）— **部分** — Takeuchi：S2 citations 端点 12 条命中，头位 **JVEB 2026 SA 治疗成功因素**（10.1016/j.jveb.2026.10.004）——元数据级记线索未入库（未读摘要不升格）；Herron 引用追溯本轮未做（预算）
+- 预算顺序自检：必查是否全部完成 **否**（6 项中 4 完成＋2 部分）；读原文方法节／表格的条目数 **无**（AVSAB 为立场声明全文级非研究方法节；FilterNet 止于摘要级——按"未读方法不升级结论"执行）；深查 **4**/上限5（AVSAB PDF、mem0 main.py、esp-aves2 HF 卡、unilm LICENSE）
+- 入库 **2**/上限6（只设上限，未凑数）：
+  1. [犬行为穿戴加速度计深度学习分类：生产规模真实世界验证（FilterNet，Animals 2021 11(6):1549）](https://doi.org/10.3390/ani11061549)（✅论文报告 gold OA；Europe PMC core 摘要直读，核查2026-12-28；窗口外补入——12-28 轮 v0 对照生产级参照，EPMC 检索命中；许可＝EPMC license 字段 cc by 单源双源待核）— 数字口径：**训练库 5,000+ 视频/2,500+ 犬（原始）／生产 1,100 万+ 设备天／验证调查 10,550 犬主 163,110 事件响应**；吃喝 sens/spec 0.988/0.983、0.949/0.999，其余行为 0.305–0.870/0.968–0.997（摘要级待方法节复核）；生产用户自报真阳率进食 95.3%（n=1,514 用户）/喝水 94.9%（n=1,491 用户）**自报层与算法层分列** — 证据层级：**摘要级** — 为何有价值：跨犬跨家庭生产级真实世界验证的文献级先例（v0 口径对照：事件响应调查非连续录像，无 FA/h/无分母/无事件区间——不构成 v0 主指标证据）；tooling.md 存量 FilterNet 行（方法参照）与 papers 新行（摘要数字承载）并存
+  2. [AVSAB 人道犬训练立场声明（2021-08）](https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf)（✅原机构专业资料；PDF 4 页全文直读，核查2026-12-28；窗口外补入——12-14 方法依据续）— 数字口径：无（立场声明非实证研究）— 证据层级：**机构声明全文级**（非研究论文，体裁分列）— 为何有价值："同一关切回来时该停止什么"的机构结论层，与 Herron 2009 个体自报数据层互补（数据＋结论双层）；常见问题（吠叫/跳跃/如厕）＝环境安排＋强化期望反应
+- 判断变化：①**AVS2 商用判定从"待核"变"NC 对待"**（HF 卡内双处 CC-BY-NC-SA-4.0 直读；cardData API 空字段系层级差异如实记）；BEATs 代码许可落定 MIT、checkpoint（OneDrive 分发无条款）收窄维持待核——v0 基线三的**研究用可行、商用评估未闭合**；②**mem0"删除语义"纠错**：API delete 现存且行为＝物理删向量＋审计表留原值——"物理删除 vs 检索屏蔽"二选一是伪问题，同一工件两层并存，删除承诺设计须逐层声明；③v0 三类方法对照获得生产级参照（FilterNet）但**主指标（FA/h/事件区间/跨家庭分列）覆盖实例仍缺**——12-01 对照结论维持；④"该停止什么"方法依据从论文数据层（Herron）扩展到机构结论层（AVSAB）。
+- 筛除／存疑：EPMC 37 命中中 36 条无关（人医疗/城市研究噪音）筛除；Takeuchi 引用 12 条中 10 条（兽医临床个案/药物试验等非本线）只记线索；AVS2 系列 10+ 条逐模型 cardData 未逐条核（抽验 1 条卡内双处一致，按系列口径记、单模型差异未排除——已注明）；FilterNet 论文标题中"FilterNet"算法命名与设备品牌未核。
+- 其他发现（自由填写）：①市场侧同晨先行完成（fff3a1b 已推 origin main，本研究预检 HEAD＝origin/main 一致、工作区干净、锁序顺接无冲突）；②**S2 citations 端点可用而 search 端点 429**（与 10-12 记录同病）——引用追溯走 citations 端点是稳定通道备忘；③arXiv API 本轮 https ＋ -L 仍解析 0 entries（http 301 教训已规避仍失败）——API 通道对短语查询语法不稳定，控制词对照法维持；④tooling.md 既有 FilterNet 行（"无已确认官方开源repo"）与 papers 新行互补——论文链接同一（ani11061549）口径一致。
+- 未入库但值得跟踪的线索：JVEB 2026 SA 成功因素（10.1016/j.jveb.2026.10.004，下轮摘要级择值——Takeuchi 线 26 年续篇）；JVEB 2025 幼犬 SRB 预防建议视频试验（10.1016/j.jveb.2025.11.002）；Herron 引用链四篇（Hiby 2004/Blackwell 2007 优先，维持）；FilterNet 全文方法节（统计口径/设备品牌）；BEATs checkpoint 许可（需作者澄清或 OneDrive 条款，未取得前不作商用假设）。
+- 深查证据层级自报：**4**/5；本轮新条目整体层级 **混合（1 摘要级论文＋1 机构声明全文级）**；工件更新为代码级/卡内直读级（mem0 main.py、HF 卡、unilm LICENSE）。
+- 覆盖（逐条）：
+  - HF API｜`models?search=aves2`（10）＋`models?search=beats&author=microsoft`（0）＋`models/EarthSpeciesProject/esp-aves2-sl-beats-all/tree/main`（5 文件）＋`raw README`（frontmatter＋正文）｜2026-12-28｜发现（AVS2 系列无 cardData license 字段但卡内双处声明 CC-BY-NC-SA-4.0）
+  - GitHub raw｜`microsoft/unilm/master/beats/README.md`（checkpoint 全 OneDrive、无许可条款）＋`master/LICENSE`（MIT）＋`mem0ai/mem0/main/mem0/memory/main.py`（def 签名＋delete/_delete_memory 实现体）｜2026-12-28｜发现
+  - WebSearch｜leave-one-dog-out/cross-family bark detection 查询｜2026-12-28｜**访问失败**（结果全噪音，未命中学术文献）；第二次查询（separation anxiety wearable）503 服务不可用
+  - S2 API｜`paper/search?query=dog activity recognition wearable leave-one-subject-out`｜2026-12-28｜**访问失败**（429）；`paper/DOI:10.2460/javma.2000.217.342/citations`｜2026-12-28｜发现（12 条，头位 JVEB 2026）
+  - arXiv API｜`all:"dog activity recognition" OR "dog bark detection"` desc 15｜2026-12-28｜**访问失败**（http 无 -L 301→https -L 仍解析 0 entries，两试）
+  - Europe PMC｜`"dog" AND "home alone" AND (monitoring OR detection) AND (accelerometer OR wearable OR camera)`（hitCount 37）＋`DOI:10.3390/ani11061549` core｜2026-12-28｜发现（1 硬货 FilterNet＋36 无关）
+  - AVSAB｜`avsab.org/.../AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf`（下载 2.2MB，pypdf 提取 4 页）｜2026-12-28｜发现（WebFetch PDF 不适用→Bash 下载通道）
+- 未完成与下轮承诺（01-11 轮或后续，按调度决定）：①JVEB 2026 SA 成功因素摘要级择值（Takeuchi 线续）；②跨家庭切分检索换通道（EPMC 换词＋浏览器通道，若再败按执行计划 §10 降频）；③arXiv 子类窗口增量**缩减为随主任务月度轻查**（连续两轮三通道失败，不再单独挂账——非删除，出处保留）；④Herron 引用追溯（Hiby 2004/Blackwell 2007 优先）；⑤下轮窗口起点维持 **2026-11-28**（水位不推进）。
+
+---
+
+---
+
 ## 2026-12-14 · AIC 学术工程侧每周扫描第十一次运行（定时任务·v9 隔周专题 12-14 轮「对齐问题和证据」）
 
 - 运行：开始 **2026-12-14T10:04:32+0900**（任务触发时间戳）；首次联网实测 **2026-12-14T10:09:05+0900**（date）；写入开始 **2026-12-14T10:18:25+0900**（.weekly-write.lock/owner.txt stat 实测）；Git 提交时间戳 **2026-12-14T10:21:58+0900**（00ae6d2，git log %cI 实测，提交后补笔回填）。
